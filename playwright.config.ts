@@ -33,7 +33,9 @@ export default defineConfig(
     trace: 'retain-on-failure',
     headless : true ,
     browserName : 'chromium' ,
-    channel : 'chrome'
+    channel : 'chrome',
+    screenshot : 'only-on-failure',
+    video : 'on'
 
   },
 
@@ -41,7 +43,7 @@ export default defineConfig(
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: { ...devices['Desktop Chrome'] , storageState : './sessionstate.json' },
     },
     //     {
     //   name: 'Brave',
@@ -55,10 +57,10 @@ export default defineConfig(
     //   },
     // },
 
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
+    // {
+    //   name: 'firefox',
+    //   use: { ...devices['Desktop Firefox'] },
+    // },
 
     // {
     //   name: 'webkit',

@@ -1,4 +1,4 @@
-import { Browser, chromium, Page, firefox, webkit } from "playwright/test";
+import { Browser, chromium, Page, firefox, webkit } from "@playwright/test";
 
 //browser ---> page ---> url ---> locator --- close
 (async () => {
